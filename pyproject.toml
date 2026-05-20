@@ -1,0 +1,15 @@
+[tool.pytest.ini_options]
+testpaths = ["app/tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "--tb=short -v --cov=app --cov-report=term-missing --cov-fail-under=80 --cov-config=pyproject.toml"
+
+[tool.coverage.run]
+omit = [
+    "app/ui/*",
+    "app/main.py",
+]
+
+[tool.coverage.report]
+fail_under = 80
