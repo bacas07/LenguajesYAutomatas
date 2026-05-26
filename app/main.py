@@ -4,7 +4,7 @@ main.py
 Punto de entrada de la aplicación Streamlit.
 
 Analizador Sintáctico Descendente Predictivo LL(1)
-para rutas Windows — Proyecto Académico
+para rutas Windows — Proyecto Académico (13 páginas)
 """
 
 import streamlit as st
